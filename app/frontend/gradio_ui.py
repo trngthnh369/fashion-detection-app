@@ -15,8 +15,7 @@ API_BATCH_ENDPOINT = f"{API_BASE_URL}/api/{API_VERSION}/detect/batch"
 
 # Authentication token (in production, use proper auth flow)
 # This should match backend token
-API_TOKEN = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ0ZXN0X3VzZXIiLCJleHAiOjE3NjAxNzg4NjN9.zpp9BJrony-NOpBlAVNWuCxYo2i4ey9wjiM27Pf1XWk"
-
+API_TOKEN = "your-actual-jwt-token-here"
 class FashionDetectionClient:
     """Client for interacting with the Fashion Detection API"""
     

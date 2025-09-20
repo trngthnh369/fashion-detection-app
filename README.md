@@ -209,13 +209,7 @@ The model identifies a wide range of fashion items, including:
 docker build -t fashion-detection .
 # Run the container
 docker run -p 5050:8000 fashion-detection
-```
-
-### 🐳 Docker Compose
-
-```bash
-docker-compose up -d
-```
+``````
 
 ## 🤝 Contributing
 
